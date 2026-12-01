@@ -10,7 +10,12 @@
     <title>Inicio | I.E. Marcial Acharán y Smith</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="../media/images/I.E.%20Colegio.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image"
+        href="../media/images/I.E.%20Colegio.webp"
+        imagesrcset="../media/images/colegio-600.webp 600w, ../media/images/colegio-800.webp 800w, ../media/images/I.E.%20Colegio.webp 1672w"
+        imagesizes="100vw"
+        type="image/webp"
+        fetchpriority="high">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Kalam:wght@400;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Kalam:wght@400;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Kalam:wght@400;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"></noscript>
@@ -61,7 +66,10 @@
     <main id="main-content" tabindex="-1">
         <section class="hero" aria-labelledby="hero-title">
             <picture class="campus-picture">
-                <source srcset="../media/images/I.E.%20Colegio.webp" type="image/webp">
+                <source
+                    srcset="../media/images/colegio-600.webp 600w, ../media/images/colegio-800.webp 800w, ../media/images/I.E.%20Colegio.webp 1672w"
+                    sizes="100vw"
+                    type="image/webp">
                 <img
                     class="campus-scene"
                     src="../media/images/I.E. Colegio.png"
@@ -106,11 +114,14 @@
                     <a href="./nosotros.html">Conoce nuestra comunidad <span aria-hidden="true">→</span></a>
                 </div>
                 <div class="family-image" data-reveal>
-                    <img
-                        src="../media/images/estudiantes-aula.jpg"
-                        alt="Estudiantes participando en una clase, fotografía ilustrativa"
-                        loading="lazy"
-                        decoding="async">
+                    <picture>
+                        <source media="(max-width: 720px)" srcset="../media/images/estudiantes-aula-600.webp" type="image/webp">
+                        <img
+                            src="../media/images/estudiantes-aula.jpg"
+                            alt="Estudiantes participando en una clase, fotografía ilustrativa"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
                     <span>Disciplina · Conocimiento · Futuro</span>
                 </div>
             </div>
